@@ -1,9 +1,9 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { format } from "date-fns";
-import { MapPin, Calendar, User } from "lucide-react";
 import type { Invite } from "@/lib/firestore/invites";
+import { format } from "date-fns";
+import { motion } from "framer-motion";
+import { Calendar, MapPin, User } from "lucide-react";
 
 function Cloud({ x, y, scale, delay }: { x: string; y: string; scale: number; delay: number }) {
   return (
@@ -91,7 +91,7 @@ export function BabyShowerTemplate({ invite, onRsvp }: { invite: Invite; onRsvp:
           transition={{ delay: 0.5 }}
           className="mb-2 text-sm font-medium tracking-[0.25em] text-sky-400 uppercase"
         >
-          You&apos;re Invited to a
+          You&apos;re Invited to
         </motion.div>
 
         <motion.h1

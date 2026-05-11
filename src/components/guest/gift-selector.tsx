@@ -22,9 +22,10 @@ export function GiftSelector({
   return (
     <div className="space-y-3">
       <div className="flex items-center gap-2">
-        <GiftIcon className="text-primary h-4 w-4" />
+        <GiftIcon className="text-primary h-6 w-6" />
         <h4 className="font-heading text-base font-semibold sm:text-sm">
-          Pick a Gift <span className="text-muted-foreground font-normal">(optional)</span>
+          Gift Ideas <span className="text-muted-foreground font-normal">(Select & cross out your selection)</span>
+        <h6 className="text-muted-foreground font-normal text-xs">Gifts are just recommendations, your presence matters more!</h6>
         </h4>
       </div>
       <div
